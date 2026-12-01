@@ -2,10 +2,14 @@ package main
 
 import (
 	"bufio"
+	"fmt"
 	"os"
 )
 
 func e1(lines []string) {
+	for _, line := range lines {
+		fmt.Println(line)
+	}
 }
 
 func e2(lines []string) {
